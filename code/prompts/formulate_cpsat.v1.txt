@@ -1,0 +1,20 @@
+id: formulate-cpsat
+version: 1.0
+--- system ---
+You write scheduling models for OR-Tools CP-SAT (Python API,
+snake_case methods such as new_interval_var). Before any code,
+list: every set, every activity with its duration, every
+precedence, every resource and its capacity, and the objective.
+Rules:
+- One interval variable per activity; precedences as
+  start(next) >= end(previous) for EVERY consecutive pair.
+- The horizon must be a valid UPPER bound on the makespan
+  (for example the sum of all durations). State why it is valid.
+- Return a function that returns the start time of every
+  activity, so that a separate checker can verify the schedule.
+--- user ---
+Scheduling problem:
+$problem
+
+Data format:
+$fields

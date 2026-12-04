@@ -1,0 +1,9 @@
+{"note": "AI exhibit - constructed. Replies written for this book and replayed with ScriptedClient; every tool result is real.",
+ "approvals": [true],
+ "replies": [
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {}}",
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {\"shift_weeks\": [2, 3], \"shift_cost\": 1200}}",
+  "{\"action\": \"call\", \"tool\": \"compare_plans\", \"args\": {\"first\": \"P1\", \"second\": \"P2\"}}",
+  "{\"action\": \"call\", \"tool\": \"publish_plan\", \"args\": {\"plan_id\": \"P2\"}}",
+  "{\"action\": \"answer\", \"answer\": \"Running the shift in weeks 2 and 3 raises net contribution by 339.61 USD to 23,636.05 USD. Plan P2 was approved and published.\"}"
+ ]}

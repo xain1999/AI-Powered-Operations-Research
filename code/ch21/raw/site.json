@@ -1,0 +1,52 @@
+{
+ "weeks": 13,
+ "suppliers": [
+  {
+   "supplier": "S1",
+   "lead": 1,
+   "capacity": 450,
+   "order_cost": 300
+  },
+  {
+   "supplier": "S2",
+   "lead": 2,
+   "capacity": 700,
+   "order_cost": 450
+  },
+  {
+   "supplier": "S3",
+   "lead": 4,
+   "capacity": 1200,
+   "order_cost": 900
+  }
+ ],
+ "items": [
+  {
+   "item": "K1",
+   "hold": 0.3,
+   "volume": 0.02,
+   "safety": 120,
+   "start": 700
+  },
+  {
+   "item": "K2",
+   "hold": 0.4,
+   "volume": 0.03,
+   "safety": 80,
+   "start": 450
+  }
+ ],
+ "transit": [
+  {
+   "item": "K1",
+   "week": 3,
+   "units": 500
+  },
+  {
+   "item": "K2",
+   "week": 3,
+   "units": 300
+  }
+ ],
+ "storage_m3": 34.0
+}

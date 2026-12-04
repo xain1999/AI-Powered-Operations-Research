@@ -1,0 +1,10 @@
+first data [analyst]: infeasible, IIS: 4 stock balances, 7 demand rows, weeks in the IIS: 1
+draft v1 [AI draft]: optimal, reported cost 1,032,168.22, 2,188 pallets produced, checker 81 violations (46 fractional trucks, 27 stock below safety, 8 end stock short)
+    e.g. trucks K1-D1 week 3: 0.583, not whole
+    e.g. stock S at D2 week 2: -27.0 < safety 15
+    e.g. end stock S at D1: 48.0 < 60
+draft v2 [AI, corrected]: optimal, reported cost 953,800.56, 1,988 pallets produced, checker 39 violations (39 fractional trucks)
+    e.g. trucks K1-D1 week 3: 0.500, not whole
+draft v3 [AI, corrected]: optimal, reported cost 955,154.37, 1,988 pallets produced, checker 0 violations
+reference [analyst]: optimal, reported cost 955,154.37, 1,988 pallets produced, checker 0 violations
+tiny instance: 4,970.00 USD (by hand: 4,970.00)

@@ -1,0 +1,69 @@
+\path{aior/__init__.py} & Aior -- companion package for AI-Powered Operations Research\\
+\path{aior/agent/__init__.py} & An optimization agent: a language model that chooses tools, with schema validation, approval gates, grounding checks and a log (Chapter 16)\\
+\path{aior/agent/loop.py} & The agent loop\\
+\path{aior/agent/planning.py} & Planning tools for the Kestrelwood agent: solve a scenario of Model 4.1, compare two plans, read order notes, publish a plan\\
+\path{aior/agent/sandbox.py} & Run untrusted Python in a separate process with a time limit, a memory limit, no inherited environment and an empty working folder\\
+\path{aior/agent/tools.py} & Tools an agent may call\\
+\path{aior/data/kestrelwood.py} & Kestrelwood Industries, Plant 1: four-week production planning data (Chapters 4 and 5)\\
+\path{aior/diagnose.py} & Diagnosing linear and mixed-integer Pyomo models (Chapter 14)\\
+\path{aior/dss/__init__.py} & Decision support for the Kestrelwood plan (Chapter 17): scenario views, uncertainty analysis, reports and a guarded query interface\\
+\path{aior/dss/core.py} & Scenario views of the production plan and their uncertainty\\
+\path{aior/dss/query.py} & A natural-language query interface with guardrails\\
+\path{aior/dss/report.py} & A recommendation report written by code from solves, and a check of any summary text against the analysis\\
+\path{aior/llm/__init__.py} & Vendor-neutral access to chat-style language models (Chapter 2)\\
+\path{aior/llm/base.py} & The one interface every model adapter implements\\
+\path{aior/llm/log.py} & Record every model call so that an AI exhibit can be traced to the exact prompt, model, settings and time that produced it\\
+\path{aior/llm/ollama.py} & Local open-weight models served by Ollama: free, and no data leaves the machine\\
+\path{aior/llm/scripted.py} & A stand-in model that returns prepared replies\\
+\path{aior/llm/sdk.py} & Adapters for paid APIs [PAID API]. Each SDK is imported only when its adapter is created, so readers without keys never need it\\
+\path{aior/models/__init__.py} & Model implementations used across chapters\\
+\path{aior/models/allocate.py} & Allocating a shortage among dealers\\
+\path{aior/models/biobjective.py} & Warehouse location with cost and emissions (Model 7.2)\\
+\path{aior/models/capacity.py} & Capacity planning under uncertain demand (Chapter 12): two-stage stochastic program by sample average approximation (Pyomo + HiGHS), an out-of-sample evaluator (SciPy + HiGHS, independent of Pyomo), and a budgeted robust capacity model (Bertsimas and Sim)\\
+\path{aior/models/cfl.py} & Capacitated facility location (Model 6.1) in Pyomo with HiGHS. `strong=True` adds the disaggregated linking constraints (6.8)\\
+\path{aior/models/embed.py} & Embedding a trained ReLU network in a MILP (Chapter 13)\\
+\path{aior/models/forecast_plan.py} & Forecast-then-optimize (Chapter 13): features for the demand models, the weekly production LP that turns a forecast into a plan, and the profit the plan earns against actual demand\\
+\path{aior/models/jobshop.py} & Job-shop scheduling (Model 9.1): CP-SAT with interval variables, and the disjunctive MILP of Manne (1960) in Pyomo with HiGHS\\
+\path{aior/models/lotsize.py} & Lot sizing with a space limit (Model 7.1): a convex NLP solved by Ipopt and, independently, from its KKT conditions\\
+\path{aior/models/netflow.py} & Network flow models (Chapter 10): min-cost flow as an LP over the node-arc incidence matrix (SciPy/HiGHS) and with NetworkX's network simplex, and a fixed-charge network-design MILP\\
+\path{aior/models/plant_pulp.py} & Model 4.1 in PuLP 4 (pip install pulp>=4 highspy)\\
+\path{aior/models/plant_pyomo.py} & Model 4.1 in Pyomo, solved with HiGHS (pip install pyomo highspy)\\
+\path{aior/models/procure.py} & Casting procurement with all-units quantity discounts, lead times, supplier capacity and storage (Model 21.1)\\
+\path{aior/models/roster.py} & Roster for Chapter 20: two weeks, named operators, CP-SAT. Hard rules: coverage, one shift a day, 11 hours' rest, at most five shifts in any seven consecutive days, at most three nights in a row, a qualified lead in every crew, and a range of shifts per person\\
+\path{aior/models/solution.py} & A solver-independent record of a Plant 1 plan\\
+\path{aior/models/sourcing.py} & Sourcing with volume discounts (Model 7.3): minimize a concave cost over a polytope\\
+\path{aior/models/supply.py} & Model 18.1: multi-period, multi-echelon distribution plan\\
+\path{aior/models/tsp.py} & Single-vehicle routing (a traveling salesman tour) for Chapter 11: construction, local search, simulated annealing, and an exact MILP (Dantzig-Fulkerson-Johnson with subtour cuts added as needed)\\
+\path{aior/models/vrp.py} & Vehicle routing (Chapter 19): instances, an exact MILP for the capacitated problem, and OR-Tools Routing for time windows\\
+\path{aior/models/workforce.py} & Shift scheduling as set covering, and a finishing plan in which production lots and opened shifts are chosen together (Model 20.1) or one after the other\\
+\path{aior/outlook.py} & A first-order LP method checked like any other draft, and the map of AI in optimization checked against the bibliography\\
+\path{aior/project/__init__.py} & The Chapter 21 capstone: casting procurement for Kestrelwood, from raw files to a checked plan and a decision report\\
+\path{aior/project/intake.py} & Read the procurement files as received, validate them, and clean them by explicit rules that leave a change log\\
+\path{aior/project/report.py} & The options put to management, a check of the plan against forecast error, and the decision report with its lint\\
+\path{aior/prompts.py} & Versioned prompt templates stored as text files, so the prompt printed in the book is the prompt the code sends\\
+\path{aior/repro.py} & Reproducibility helpers (Chapter 8): fingerprints of data and an environment report\\
+\path{aior/risk/__init__.py} & Failure modes, sharing data with AI services, fairness measures, release records, licenses and the risk register\\
+\path{aior/risk/catalog.py} & The failure modes of AI drafts met in this book, and the check that caught each one\\
+\path{aior/risk/provenance.py} & Where every artifact of the project came from\\
+\path{aior/risk/register.py} & The team's risk register, checked: every failure mode of the catalog has a control, and every control names a check that exists in the repository\\
+\path{aior/risk/release.py} & The release record of a model, and the rules that must hold before anyone signs it off\\
+\path{aior/risk/share.py} & Share a planning model with an outside AI service without its names or absolute values\\
+\path{aior/sensitivity.py} & Sensitivity analysis for linear Pyomo models (Chapter 15): shadow prices with their ranges from HiGHS, and one-sided rates of change measured by re-solving\\
+\path{aior/solvers.py} & Locate solver executables installed outside Python\\
+\path{aior/spec/__init__.py} & Structured model specifications and their checks (Chapter 3)\\
+\path{aior/spec/checks.py} & Checks that use the specification and the requirements, never the assistant that wrote them\\
+\path{aior/spec/compile.py} & Compile a ModelSpec (Chapter 3) and its data into a Pyomo model (Chapter 16)\\
+\path{aior/spec/model.py} & A JSON schema for optimization models\\
+\path{aior/spec/refine.py} & Draft, check, and send the findings back until the checks pass or the round limit is reached\\
+\path{aior/spec/units_check.py} & Dimensional analysis of a ModelSpec: every term added, subtracted or compared must have the same unit, and the objective must have its declared unit\\
+\path{aior/units.py} & Units as products of base symbols with integer exponents, so that h/unit * unit/week == h/week\\
+\path{aior/verify/__init__.py} & Independent verification tools: they read data and solutions, never the modeling code that produced them\\
+\path{aior/verify/cfl_checks.py} & Independent checks for facility location solutions: feasibility, optimality by complete enumeration (small instances only), and detection of big-M values that act as hidden capacities\\
+\path{aior/verify/flow_checks.py} & Solver-free checks for network flows (Chapter 10)\\
+\path{aior/verify/plant_checks.py} & Independent checks of a Plant 1 plan\\
+\path{aior/verify/procure_checks.py} & Independent checks for Chapter 21\\
+\path{aior/verify/roster_checks.py} & Independent checks of a roster (Chapter 20), written from the rules as stated to the planners, not from the model\\
+\path{aior/verify/route_checks.py} & Independent checks of vehicle routes (Chapter 19): every customer served once, loads within capacity, time windows met with service times, and the distance recomputed from coordinates\\
+\path{aior/verify/schedule_checks.py} & Solver-free checks for job-shop schedules (Chapter 9)\\
+\path{aior/verify/supply_checks.py} & Independent checks of a distribution plan (Chapter 18)\\
+\path{aior/verify/tour_checks.py} & Solver-free checks for routes (Chapter 11)\\

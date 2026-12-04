@@ -1,0 +1,36 @@
+[1] contracts per month, not per week
+    symptom: infeasible
+    IIS: ceil[H,4], contract[H,4]
+    elastic: contract[C,1] -4, contract[C,2] -1, contract[H,1] -9, contract[H,2] -4, contract[H,4] -2
+[2] space 1.2 instead of 12 m2
+    symptom: infeasible
+    IIS: space[4], endstock[F], endstock[H], bound of I[B,4], bound of I[C,4]
+    elastic: space[4] +2.0
+[3] spot price per carton read as per unit
+    symptom: unbounded
+    artificial bounds: 29 at the bound: 16 spot sales w, 13 purchases z
+[4] capacity in minutes, not hours
+    symptom: plausible plan
+    known solution: tiny instance 3,585.0 USD, hand solution 2,985.0
+[5] overtime cost added, not subtracted
+    symptom: optimal
+    independent check: reported 36,585 USD, recomputed 16,809
+[6] end stock required in week 1
+    symptom: optimal
+    independent check: 4 violations, e.g. end stock B: 0.00 < 20
+[7] demand row missing, read as zero
+    symptom: optimal
+    data completeness: missing [('F', 4)], plan sells 0 F in week 4
+[8] objective sense left at minimize
+    symptom: optimal
+    a feasible plan: contracts only earn 3,976 USD, more than the optimum -6,460
+[9] time limit read as optimal
+    symptom: a schedule
+    status and bound: maxTimeLimit, makespan 882, bound 637 (gap 28%)
+[10] M = 1e10, presolve off
+    symptom: optimal
+    integrality check: 8 of 8 binaries fractional, largest 6.7e-07
+    reported cost 105,954.78, true optimum 956,812.20
+    same model, default presolve: cost 956,812.20
+    coefficient range 1 to 1e+10
+    with y rounded: 8 violations, e.g. W1: ships 5537.0, limit 0

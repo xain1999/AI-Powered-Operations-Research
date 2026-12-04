@@ -1,0 +1,9 @@
+largest customer demand: 1,190
+guessed M = 500: optimal, cost 999,537.73
+  open sites ['W1', 'W2', 'W3', 'W5']
+  feasibility violations: 0
+  arcs held at M below their natural bound: 24
+derived M: optimal, cost 957,047.63
+  open sites ['W1', 'W2', 'W5', 'W6']
+  feasibility violations: 0
+  arcs held at M below their natural bound: 0

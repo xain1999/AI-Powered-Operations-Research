@@ -1,0 +1,7 @@
+'fixed' model: optimal, contribution 25,214.87
+  violates: end stock B: 0.00 < 20
+  violates: end stock H: 0.00 < 10
+  violates: end stock F: 0.00 < 15
+  violates: end stock C: 0.00 < 5
+  peak space used 1.20 of 12 m2
+corrected data: optimal, contribution 23,296.44, violations 0

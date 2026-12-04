@@ -1,0 +1,6 @@
+SciPy 1.18.1
+(a) loud failure:
+    linprog() got an unexpected keyword argument 'maximize'
+(b) silent failure: HiGHS Status 7: Optimal
+    x=[0.0, 0.0], objective=0
+(c) runs with warning: x=[50.0, 25.0]; DeprecationWarning

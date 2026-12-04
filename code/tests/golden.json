@@ -1,0 +1,13 @@
+{
+  "data": {
+    "plant_data": "9016fa3622d6fbb6",
+    "facility_data": "b2061b0048999970",
+    "lot_data": "caee783cb8bc1a2e",
+    "supplier_data": "3ead86da7afa4d94"
+  },
+  "optimum": {
+    "plant_lp": 23296.4417,
+    "cfl_milp": 956812.2,
+    "lot_cost": 27547.0435
+  }
+}

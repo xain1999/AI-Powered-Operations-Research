@@ -1,0 +1,8 @@
+ 8x40  weak   root gap  9.33%  nodes   5    0.1 s  optimal
+ 8x40  strong root gap  7.99%  nodes   1    0.0 s  optimal
+15x100 weak   root gap  3.85%  nodes  15    0.7 s  optimal
+15x100 strong root gap  2.46%  nodes  13    1.6 s  optimal
+25x200 weak   root gap  2.10%  nodes  18    2.8 s  optimal
+25x200 strong root gap  1.00%  nodes  11    4.2 s  optimal
+40x300 weak   root gap  0.88%  nodes  67    4.3 s  optimal
+40x300 strong root gap  0.49%  nodes  33    8.3 s  optimal

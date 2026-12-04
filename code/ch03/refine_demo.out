@@ -1,0 +1,25 @@
+template formulate-lp v1.0 (05aae17798e2)
+
+round 1:
+  PASS  schema
+  PASS  declared symbols
+  PASS  index arity
+  FAIL  index order
+  PASS  free indices
+  FAIL  requirement coverage
+  PASS  sourced constraints
+  - C1: a[p,r] position 1 expects an index of R, got p
+  - C1: a[p,r] position 2 expects an index of P, got r
+  - R5 is not covered: At most 50 brackets can be sold per week.
+
+round 2:
+  PASS  schema
+  PASS  declared symbols
+  PASS  index arity
+  PASS  index order
+  PASS  free indices
+  PASS  requirement coverage
+  PASS  sourced constraints
+
+accepted: True (2 constraints)
+messages sent in round 2: 4

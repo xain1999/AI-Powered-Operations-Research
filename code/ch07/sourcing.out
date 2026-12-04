@@ -1,0 +1,5 @@
+Ipopt from [600, 600, 550]: optimal, cost 39,424.3, q=[850, 900, 0]
+Ipopt from [100, 900, 750]: optimal, cost 44,938.4, q=[0, 900, 850]
+Ipopt from [0, 0, 1750]: optimal, cost 47,164.1, q=[0, 0, 1750]
+Couenne (global): optimal, cost 39,424.3, q=[850, 900, 0]
+best of 5 vertices: 39,424.3

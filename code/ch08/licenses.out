@@ -1,0 +1,18 @@
+MIT: annotated-types, ast-serialize, cpsat-logutils, highspy,
+    immutabledict, iniconfig, librt, mypy, mypy-extensions, narwhals,
+    pluggy, pulp, pydantic, pydantic-core, pytest, ruff, six, typing-
+    inspection
+BSD-3-Clause: cloudpickle, joblib, networkx, pyomo, scikit-learn,
+    threadpoolctl
+Apache 2.0: ortools, sortedcontainers
+BSD License: pandas, scipy
+Apache-2.0: absl-py
+MPL-2.0: hypothesis
+BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0: numpy
+not declared: orloge
+Apache-2.0 OR BSD-2-Clause: packaging
+Mozilla Public License 2.0 (MPL 2.0): pathspec
+3-Clause BSD License: protobuf
+BSD-2-Clause: pygments
+Dual License: python-dateutil
+PSF-2.0: typing-extensions

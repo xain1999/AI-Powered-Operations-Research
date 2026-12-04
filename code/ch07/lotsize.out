@@ -1,0 +1,8 @@
+space at unconstrained EOQ: 16.57 m2 (limit 10)
+  B: EOQ  131.56  Ipopt   82.61  KKT   82.61
+  C: EOQ   98.06  Ipopt   60.36  KKT   60.36
+  F: EOQ  120.10  Ipopt   73.93  KKT   73.93
+  H: EOQ  116.02  Ipopt   67.36  KKT   67.36
+multiplier: Ipopt 1278.31, KKT 1278.31 USD per m2-year
+annual cost: Ipopt 27,547.04, KKT 27,547.04 USD
+re-solved with 11 m2: saves 1,095.28 USD/year

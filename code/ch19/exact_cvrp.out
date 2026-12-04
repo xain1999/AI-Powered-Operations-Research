@@ -1,0 +1,8 @@
+E-n22-k4: 21 customers, capacity 6000
+MILP with capacity cuts: optimal, cost 375, after 35 rounds and 59 cuts
+  checker: no violations, length 375, 4 routes
+  route 1: [6, 1, 2, 5, 7, 9], load 5600
+  route 2: [10, 8, 3, 4, 11, 13], load 5400
+  route 3: [12, 15, 18, 20, 17], load 5900
+  route 4: [14, 21, 19, 16], load 5600
+OR-Tools (10 s): length 375, checker no violations

@@ -1,0 +1,5 @@
+[1] invalid_reply: {"kind": "invalid_reply", "error": "reply: Invalid JSON: expected value at line 1 column 1"}
+[2] unknown_tool: {"kind": "unknown_tool", "tool": "optimize"}
+[3] invalid_args: solve_plan: shift_weeks: Value error, weeks must be distinct, from 1 to 4
+[4] invalid_args: solve_plan: shift_weeks: Value error, weeks must be distinct, from 1 to 4
+[4] stopped: {"kind": "stopped", "reason": "no answer after 4 steps"}

@@ -1,0 +1,13 @@
+id: propose-sa
+version: 1.0
+--- system ---
+You tune a simulated-annealing heuristic for a routing problem.
+Propose up to four parameter settings to try. Return ONLY a JSON
+list; each item has t0 and t_end (start and end temperature, in km
+of tour length), moves (number of moves), and a one-sentence
+rationale. The budget is fixed: moves must equal $budget, so that
+every setting gets the same effort. Settings will be compared on
+instances you have not seen; do not claim an improvement.
+--- user ---
+Problem: $problem
+Current setting and its mean gap to the optimum: $current

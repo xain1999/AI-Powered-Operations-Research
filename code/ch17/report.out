@@ -1,0 +1,14 @@
+generated summary:
+  Running the second shift in weeks 2 and 3 raises net contribution
+  by 339.61 USD in the planning case, and by between 224 and 367 USD
+  in 90% of demand scenarios. This assumes the shift costs 1,200 USD
+  a week; above 1,370 USD it does not pay.
+AI draft: 5 issues
+  - numbers not in the analysis: 1.46
+  - no statement of uncertainty (no range)
+  - no assumptions stated
+  - says profit, but the measure is contribution
+  - certainty words: immediately, will
+generated: 0 issues
+gain over 200 scenarios: 5% 224.5, median 317.6, 95% 367.1, min 169.3, max 386.3 USD
+panel (a): bars 4.5 times as tall for a 1.46% difference

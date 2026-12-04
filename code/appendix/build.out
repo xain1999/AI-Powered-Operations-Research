@@ -1,0 +1,5 @@
+model boxes: 19
+prompts: 16, shown in a chapter: 16
+modules: 69
+pinned: numpy 2.5.3, scipy 1.18.1, pandas 3.0.5, pyomo 6.11.0, pulp 4.3.1, highspy 1.16.0, ortools 9.15.6755, networkx 3.7, scikit-learn 1.9.1, pydantic 2.13.5, pytest 9.1.1, hypothesis 6.170.21, ruff 0.17.6, mypy 2.3.1
+glossary terms not found in any chapter: []

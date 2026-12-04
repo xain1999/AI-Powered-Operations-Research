@@ -1,0 +1,20 @@
+Requirements
+R1 Order K1 and K2 for each of the 13 weeks so that the weekly
+   forecast is met ("what to order from whom, and when").
+R2 Price each order by the supplier's volume breaks ("price lists
+   with volume breaks").
+R3 Keep stock at or above safety stock every week ("we have to keep
+   safety stock").
+R4 Stock must fit in the casting store of 34 m3 ("holds only 34 m3").
+R5 Answer: the cost of not depending on S3; whether renting the
+   10 m3 bay at about 60 USD a week pays; how sure the numbers are.
+Assumptions
+A1 "Not depending on S3" means buying at most 50% of the units from
+   S3. If management means something else, the cost changes.
+A2 Lead times, capacities and order costs are as in the site file.
+Questions
+Q1 Is the forecast final, or will planning revise it?
+Q2 Does the bay's rent include handling?
+Success criteria
+C1 The plan meets every requirement when checked independently.
+C2 The report answers the three questions with numbers.

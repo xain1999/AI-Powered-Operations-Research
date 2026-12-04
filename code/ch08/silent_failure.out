@@ -1,0 +1,4 @@
+status Infeasible, has_solution False
+pulp.value(objective) = 0.0, x = 0.0
+plant_pulp raised: PuLP/HiGHS returned Infeasible
+plant_pyomo raised: A feasible solution was not found, so no solution can be loaded

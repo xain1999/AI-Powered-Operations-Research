@@ -1,0 +1,60 @@
+term|definition|pattern
+Acceptance test|A test written from the requirements before the work is done, which the result must pass to count as complete.|acceptance test
+Agent|A language model run in a loop that chooses tools, receives their results as data and decides the next step.|\bagent\b
+All-units discount|A price schedule in which the price reached at a volume break applies to the whole order quantity.|all-units
+Assumptions register|A list of every assumption a model makes, each with its source and what would change if it were wrong.|assumptions register
+Big-M constraint|A constraint that is switched on or off by a binary variable through a large constant M. In this book M is always derived from stated bounds.|big-M
+Binary variable|A variable restricted to the values 0 and 1, used to model yes-or-no decisions.|binary variable
+Branch and bound|An exact method for integer programs that splits the problem into subproblems and discards those whose bound shows they cannot contain a better solution.|branch.and.bound
+Certificate|Evidence that a claimed result is correct and that can be checked independently, such as a dual solution proving an LP optimal.|certificate
+Comparison log|A record of each step of a project that an assistant took part in: what was produced, by whom, what checked it and what the check found.|comparison log
+Complementary slackness|The LP optimality condition that a constraint with slack has a zero dual value and a variable at a positive value has a zero reduced cost.|complementary slackness
+Constraint programming (CP)|A solving approach that searches over discrete domains using propagation and specialized global constraints. CP-SAT combines it with SAT techniques.|constraint programming
+Constructed exhibit|An AI output written for the book to show a realistic error, labeled as such and replayed from a file.|constructed
+Convex set|A set that contains the whole segment between any two of its points.|convex
+Decision owner|The person who acts on a model's result and makes the choices the model cannot, such as risk appetite or a fairness criterion.|decision owner
+Dual value (shadow price)|The rate at which the optimal objective changes per unit change in a constraint's right-hand side, valid within its range.|shadow price
+Duality gap|The difference between the objective values of a primal and a dual solution, which is zero for an optimal pair of a linear program.|duality gap
+Exposure|In this book, the largest stock-out that a plan would suffer if one delivery from a supplier never arrived.|exposure
+Faulty Draft|A labeled exhibit of a plausible AI-produced model or text that contains an error, shown with the check that catches it.|Faulty Draft
+Feasible solution|A solution that satisfies every constraint of a model.|feasible
+First-order method|An optimization method that uses only function values and gradients or matrix-vector products, such as PDLP for linear programs.|first-order
+Predict-then-optimize|Predicting uncertain inputs with a statistical or learned model and then solving an optimization model with the predictions.|predict.then.optimi
+Golden master test|A test that compares a program's output with a stored reference output to detect any change in behavior.|golden.master
+Grounding check|A check that every number in a generated answer appears in the results of a computation.|grounding check
+Hallucination|Fluent output from a language model that is not supported by its input or by any source.|hallucinat
+Heuristic|A method that finds good solutions quickly without a guarantee of optimality.|heuristic
+Independent checker|Code that verifies a solution from the original data and requirements, sharing no code with the model that produced it.|independent checker
+Infeasible model|A model whose constraints no solution can satisfy at once.|infeasib
+Irreducible infeasible subsystem (IIS)|A set of constraints that is infeasible but becomes feasible if any one of them is removed.|irreducible
+Large language model (LLM)|A neural network trained on large amounts of text to predict the next token, used to generate text and code.|large language model
+Leak check|A search of the exact text sent to an outside service for names and values that must not leave.|leak check
+Linear program (LP)|An optimization model with a linear objective, linear constraints and continuous variables.|linear program
+Lint|An automatic check of text or code for patterns that are often wrong, such as an unsupported number in a summary.|\blint
+Local optimum|A feasible solution at least as good as every feasible solution sufficiently close to it, but not necessarily the best overall. It is strict if it is strictly better than all of them.|local optim
+Lot sizing|Deciding how much to produce in each period when setups have fixed costs, trading setup against holding cost.|lot.sizing
+Max-min fairness|An allocation rule that maximizes the outcome of the worst-off party.|max-min
+MIP gap|The relative difference between the best solution found and the best bound in a mixed integer program.|MIP gap
+Mixed integer program (MIP, MILP)|An optimization model in which some variables must take integer values, called an MILP when it is otherwise linear.|mixed.integer
+Model box|In this book, the formal statement of a model: its sets, parameters with units, variables, objective and constraints.|modelbox
+Disguise (of data)|Renaming and scaling data before sharing them, so that the shared problem is mathematically the same but names and absolute values are hidden. Ratios are not.|disguised (data|problem|payload)|disguise is
+Optimality tolerance|The accuracy within which a solver declares a solution optimal. A first-order method may stop at a slightly infeasible point.|tolerance
+Price of fairness|The relative loss of efficiency under a fair allocation compared with the most efficient one.|price of fairness
+Prompt injection|Instructions hidden in data that a language model reads, intended to make it act against its instructions.|prompt injection
+Prompt template|A prompt kept in a versioned file with placeholders, so that the same request can be repeated and tested.|template
+Property-based test|A test that checks a property of the code on many generated inputs rather than on a few chosen examples.|property-based
+Provenance|A record of where each artifact came from: written by the team, third-party with a license, or drafted by an assistant.|provenance
+Reduced cost|For a variable at a bound in a given basis, the rate at which the objective changes per unit increase of that variable, the other nonbasic variables held fixed. It is a marginal rate that depends on the basis.|reduced cost
+Relaxation|A version of a model with some constraints loosened, such as dropping integrality, whose optimum bounds the original.|relaxation
+Release record|A record of a model version, its data, the checks run with their evidence, its limitations, its author and its approver.|release record
+Requirement trace|A table linking each requirement of a brief to the constraint or term of the model that implements it.|requirement trace
+Robust optimization|Optimization that requires constraints to hold for every value of uncertain parameters in a stated set.|robust
+Sample average approximation (SAA)|Replacing an expectation over uncertain parameters with an average over sampled scenarios.|sample average approximation
+Scenario|One possible realization of uncertain parameters, or one set of assumptions under which a model is solved.|scenario
+Sensitivity analysis|Studying how the optimal solution and its value change when the data change.|sensitivity analysis
+Simplex method|The classical algorithm for linear programs, which moves between vertices of the feasible region.|simplex
+Solver|Software that computes optimal or good solutions of a stated class of models, such as HiGHS for LP and MIP.|\bsolver\b
+Stochastic programming|Optimization with uncertain parameters described by probability distributions, often in stages: decide, observe, adjust.|stochastic program
+Two-stage model|A stochastic model with decisions made before uncertainty is revealed and recourse decisions made after.|two-stage
+Unbounded model|A model whose objective can be improved without limit, usually because a constraint is missing.|unbounded
+Validation (of data)|Checking data against rules written from a data dictionary before they are used in a model.|validat

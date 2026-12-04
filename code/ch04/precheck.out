@@ -1,0 +1,11 @@
+Kestrelwood Plant 1, seed 2026, weeks [1, 2, 3, 4]
+1. contract <= demand in every week: PASS
+2. hours for contract volume, per resource:
+   m: need  128.0 h, have  696.0 h  PASS
+   a: need   78.4 h, have  656.0 h  PASS
+   f: need   40.0 h, have  304.0 h  PASS
+3. starting stock space 3.20 m2 <= W = 12 m2: PASS
+Hours needed to meet all forecast demand vs available:
+   m:  895.4 h needed;  600.0 h regular,  696.0 h with overtime
+   a:  648.1 h needed;  560.0 h regular,  656.0 h with overtime
+   f:  309.1 h needed;  240.0 h regular,  304.0 h with overtime

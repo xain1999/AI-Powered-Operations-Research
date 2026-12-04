@@ -1,0 +1,17 @@
+epsilon-constraint (25 caps): 7 Pareto points
+weighted sum (41 prices): 5 Pareto points
+w = carbon prices (USD/t) at which each point is optimal
+   956,812 USD  906.1 t 4 sites w 0 to 533         found
+   971,065 USD  889.1 t 4 sites w unsupported      MISSED
+   973,179 USD  875.4 t 4 sites w 533 to 1,559     found
+ 1,009,478 USD  852.1 t 4 sites w 1,559 to 2,530   found
+ 1,185,000 USD  782.8 t 5 sites w 2,530 to 16,657  found
+ 1,453,027 USD  766.7 t 6 sites w 16,657 to 20,130 MISSED
+ 1,742,966 USD  752.3 t 7 sites w 20,130 to any    found
+check against all feasible plans (solver bound at mid-price):
+     956,812 USD  w      267  gap to bound 0.0e+00  supported
+     973,179 USD  w    1,046  gap to bound 0.0e+00  supported
+   1,009,478 USD  w    2,044  gap to bound 0.0e+00  supported
+   1,185,000 USD  w    9,594  gap to bound 4.3e-16  supported
+   1,453,027 USD  w   18,393  gap to bound 0.0e+00  supported
+   1,742,966 USD  w   40,260  gap to bound 0.0e+00  supported

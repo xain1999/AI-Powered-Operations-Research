@@ -1,0 +1,8 @@
+draft B: 0 errors from the Chapter 3 checks
+  compiled and solved: optimal, 3,500.0 USD/week, x = {'B': 50.0, 'H': 25.0}
+draft A: 3 errors from the Chapter 3 checks
+  compiler: no data for a['B', 'm']
+"__import__('os').system('rm -rf ~')": refused, unexpected character at '.system('rm -rf ~')'
+'x[p] * x[p] <= d[p]': refused, product of two variables: the model would not be linear
+'sum(q in P: x[q]) <= 80': refused, 'q in P': q is not the index of set P
+'x[p] <= e[p]': refused, 'e' is not declared

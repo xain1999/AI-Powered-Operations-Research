@@ -1,0 +1,5 @@
+ordinary code        ok       45
+endless loop         timeout  killed after 2.0 s
+memory bomb          error    MemoryError
+environment          ok       {'LC_CTYPE': 'C.UTF-8'}
+reads a system file  ok       root:x:0:0:root:/roo

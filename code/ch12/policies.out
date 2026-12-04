@@ -1,0 +1,8 @@
+mean value (EV)        K=( 11170,  8095, 3855)  E[profit]   156,278 +/-  813  5%   70,401  P(all served) 51.2%
+stochastic, SAA N=200  K=( 10362,  7700, 3705)  E[profit]   158,574 +/-  661  5%   84,149  P(all served) 38.4%
+robust, Gamma=1        K=( 12610,  9315, 4287)  E[profit]   144,259 +/- 1,130  5%   40,769  P(all served) 73.6%
+robust, Gamma=2        K=( 13830, 10083, 4711)  E[profit]   128,588 +/- 1,323  5%   17,441  P(all served) 86.6%
+robust, Gamma=4        K=( 15638, 11333, 5397)  E[profit]    97,715 +/- 1,491  5%  -18,371  P(all served) 96.0%
+perfect information (WS) E[profit] 188,592
+EVPI estimate = WS - SAA plan = 30,018 +/- 456
+VSS estimate = SAA plan - EV plan = 2,296 +/- 197 (paired, same scenarios)

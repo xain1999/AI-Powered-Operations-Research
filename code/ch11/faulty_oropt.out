@@ -1,0 +1,3 @@
+after 2-opt: 583.46 km (3.19% above the optimum 565.40)
+step 1: reported 572.77 km, recomputed 571.88 km, 60 stops; checker: ['1 node(s) never visited: [12]']
+after 50 steps: reported 397.59 km (-29.68%), 11 of 61 stops

@@ -1,0 +1,11 @@
+K known solution  X cross-library  F feasibility
+D dual certificate  P/W properties on narrow/wide instances
+mutant                        K X F D P W  without W  with W
+M0 original                   . . . . . .  passes     passes
+M1 drop I0 in balance         x x x x x x  killed     killed
+M2 drop overtime in capacity  x . . . . x  killed     killed
+M3 drop contract minimum      . x x . x x  killed     killed
+M4 holding cost sign          x x x x x x  killed     killed
+M5 drop end-stock rule        x x x . x x  killed     killed
+M6 space uses production      . . . . . x  SURVIVES   killed
+M7 double overtime limit      . . . . . x  SURVIVES   killed

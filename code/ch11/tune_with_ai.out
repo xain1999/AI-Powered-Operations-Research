@@ -1,0 +1,6 @@
+rejected t0=1, t_end=0.001, moves=2000000: Input should be less than or equal to 100000
+rejected t0=0.05, t_end=0.5, moves=100000: Value error, t_end must be below t0
+setting                 train (3 inst.)  test (5 inst.)
+t0=10    t_end=0.01               2.50%           3.53%
+t0=2     t_end=0.01               3.42%           3.64%
+t0=30    t_end=0.1                2.73%           2.16%

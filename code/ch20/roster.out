@@ -1,0 +1,7 @@
+plan for 9, roster: INFEASIBLE; conflicting rules: rest, nights
+plan for 9 with run limit, roster: OPTIMAL, 87 shifts for 9 operators (9-10 each); checker 0 violations; {'days_off_refused': 13, 'unwanted_nights': 0, 'weekend_spread': 1}
+plan for 11, drafted roster: OPTIMAL, 84 shifts for 11 operators (7-8 each); checker 8 violations; {'days_off_refused': 2, 'unwanted_nights': 0, 'weekend_spread': 1}
+    op02: 6 shifts on days 3-9
+    op02: 6 shifts on days 4-10
+    op05: 6 shifts on days 3-9
+plan for 11, roster: OPTIMAL, 84 shifts for 11 operators (7-8 each); checker 0 violations; {'days_off_refused': 2, 'unwanted_nights': 0, 'weekend_spread': 1}

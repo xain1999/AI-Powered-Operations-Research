@@ -1,0 +1,34 @@
+{
+  "name": "Kestrelwood weekly product mix",
+  "sets": [
+    {"name": "P", "index": "p", "description": "products",
+     "elements": ["B", "H"]},
+    {"name": "R", "index": "r", "description": "resources",
+     "elements": ["m", "a"]}
+  ],
+  "parameters": [
+    {"name": "c", "indices": ["P"], "unit": "USD/unit",
+     "description": "contribution per unit"},
+    {"name": "a", "indices": ["R", "P"], "unit": "h/unit",
+     "description": "hours of resource r per unit of product p"},
+    {"name": "u", "indices": ["R"], "unit": "h/week",
+     "description": "weekly capacity of resource r"},
+    {"name": "d", "indices": ["P"], "unit": "units/week",
+     "description": "weekly sales limit of product p"}
+  ],
+  "variables": [
+    {"name": "x", "indices": ["P"], "domain": "nonnegative",
+     "unit": "units/week", "description": "weekly production"}
+  ],
+  "objective": {"sense": "max",
+                "expression": "sum(p in P: c[p] * x[p])",
+                "unit": "USD/week", "requirements": ["R1"]},
+  "constraints": [
+    {"id": "C1", "description": "resource capacity", "for_all": ["r"],
+     "expression": "sum(p in P: a[r,p] * x[p]) <= u[r]",
+     "requirements": ["R2", "R3"]},
+    {"id": "C2", "description": "sales limits", "for_all": ["p"],
+     "expression": "x[p] <= d[p]", "requirements": ["R4", "R5"]}
+  ],
+  "assumptions": ["Fractional units are acceptable for a weekly plan."]
+}

@@ -1,0 +1,10 @@
+8 dealers order 537 units; supply 376
+most margin                 margin 20,333.21  fill 0%-100%  cut off 2
+equal fill rate (max-min)   margin 18,713.38  fill 70%-70%  cut off 0
+equal units (proportional)  margin 18,396.57  fill 57%-100%  cut off 0
+pro rata to last year       margin 18,451.91  fill 62%-90%  cut off 0
+in whole housings (largest remainders):
+most margin                 margin 20,333.21  fill 0.0%-100.0%  shipped 376
+equal fill rate (max-min)   margin 18,717.79  fill 68.6%-70.7%  shipped 376
+equal units (proportional)  margin 18,396.57  fill 57.5%-100.0%  shipped 376
+pro rata to last year       margin 18,449.43  fill 61.6%-90.2%  shipped 376

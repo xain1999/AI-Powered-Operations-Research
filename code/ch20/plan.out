@@ -1,0 +1,5 @@
+demand over 14 days needs 183.7 finishing hours; a shift gives 7.5 h with a crew of 3
+production first, then shifts: optimal, 31,656.15 USD (shifts 28,530, setups 2,200, holding 926); 33 shifts, 9 days with all three
+integrated: optimal, 26,605.62 USD (shifts 23,348, setups 2,070, holding 1,188); 28 shifts, 8 days with all three
+integrated, 9 operators: optimal, 26,785.45 USD (shifts 23,520, setups 2,330, holding 935); 29 shifts, 9 days with all three
+integrated, 9 operators, at most 3 full days in a row: optimal, 27,063.80 USD (shifts 23,670, setups 2,580, holding 814); 29 shifts, 8 days with all three

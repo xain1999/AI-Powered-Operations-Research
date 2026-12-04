@@ -1,0 +1,4 @@
+operators needed by hour: 2 2 2 2 2 4 5 8 10 9 9 7 8 9 10 9 8 7 5 4 3 3 2 3
+8-hour shifts within the day  : LP 20.00 (0 fractional), integer 20; starts {0: 2, 5: 3, 6: 1, 7: 2, 8: 4, 11: 3, 12: 2, 16: 3}
+8-hour shifts around the clock: LP 20.00 (0 fractional), integer 20; starts {1: 1, 4: 2, 5: 2, 6: 1, 7: 2, 8: 2, 11: 3, 12: 2, 14: 2, 16: 1, 21: 1, 22: 1}
+cyclic example, 3 periods, 2-period shifts: LP 1.50 with x = [0.5, 0.5, 0.5], integer 2

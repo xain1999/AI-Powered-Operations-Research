@@ -1,0 +1,7 @@
+cap[m,1]: dual 35.9167, range [156.75, 165.90]
+  capacity  156.75 h: rate left 35.9167, right 35.9167 USD/h
+  capacity  160.00 h: rate left 35.9167, right 35.9167 USD/h
+  capacity  165.90 h: rate left 35.9167, right 35.1667 USD/h
+at 165.90 h the solver reports dual 35.1667; rates left 35.9167, right 35.1667
+finishing week 1 (60 h, dual 0): rates left 0.0000, right 0.0000 USD/h
+finishing week 2 (60 h, dual 0): rates left 0.0000, right 0.0000 USD/h

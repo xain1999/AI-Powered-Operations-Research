@@ -1,0 +1,30 @@
+no shift: 23,296.44 USD
+MILP: shift in weeks [2, 3], 23,636.05 USD (gain +339.61)
+shift in all four weeks: 22,593.72 USD (gain -702.72)
+enumeration of 16 week sets: best [2, 3], 23,636.05 USD
+  weeks [1]      gross gain  1205.97 USD
+  weeks [2]      gross gain  1303.23 USD
+  weeks [3]      gross gain  1471.09 USD
+  weeks [4]      gross gain   954.75 USD
+  weeks [2, 3]   gross gain  2739.61 USD
+LP relaxation z: [0.0, 0.219, 1.0, 0.458]
+  week 1: dual 27.98 USD/h x 40 h = 1,119; adding the shift changes the net value by -519.52
+  week 4: dual 36.67 USD/h x 40 h = 1,467; adding the shift changes the net value by -448.59
+what-if (demand factor, cost per week): best weeks, net gain
+  0.9    900: [2, 3]         +737.59
+  0.9   1200: [3]            +169.80
+  0.9   1500: []               +0.00
+  1.0    900: [2, 3]         +939.61
+  1.0   1200: [2, 3]         +339.61
+  1.0   1500: []               +0.00
+  1.1    900: [2, 3]         +965.59
+  1.1   1200: [2, 3]         +365.59
+  1.1   1500: [3]              +9.37
+  1.2    900: [2, 3]         +983.33
+  1.2   1200: [2, 3]         +383.33
+  1.2   1500: [3]             +52.75
+largest regret over the 12 cases [USD]:
+  shift in weeks []              983.33
+  shift in weeks [3]             368.52
+  shift in weeks [2, 3]          462.41
+  shift in weeks [1, 2, 3, 4]   2001.00

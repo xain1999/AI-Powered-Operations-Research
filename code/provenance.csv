@@ -1,0 +1,16 @@
+path,origin,license,source
+ch03/exhibit_draft_a.json,ai-constructed,,written for the book; replayed by ScriptedClient
+ch03/exhibit_draft_b.json,ai-constructed,,written for the book; replayed by ScriptedClient
+ch05/faulty_balance.py,ai-constructed,,Faulty Draft 5.1 run against the checker
+ch16/transcripts/case.json,ai-constructed,,written for the book; tool results are real
+ch16/transcripts/injection.json,ai-constructed,,written for the book; tool results are real
+ch16/transcripts/lost.json,ai-constructed,,written for the book; tool results are real
+ch16/transcripts/shift.json,ai-constructed,,written for the book; tool results are real
+ch17/query_replies.json,ai-constructed,,written for the book; answers from real solves
+ch17/summary_ai.txt,ai-constructed,,Faulty Draft 17.1
+ch21/requirements_ai.txt,ai-constructed,,written for the book; checked in ch21/workflow.py
+ch21/summary_ai.txt,ai-constructed,,written for the book; checked in ch21/workflow.py
+data/benchmarks/E-n22-k4.txt,third-party,MIT (as distributed in PyVRP),PyVRP tests/data at the commit in SOURCE.txt; Christofides and Eilon (1969)
+data/benchmarks/RC208.vrp,third-party,MIT (as distributed in PyVRP),PyVRP tests/data at the commit in SOURCE.txt; Solomon (1987)
+data/benchmarks/RC208.sol,third-party,MIT (as distributed in PyVRP),PyVRP tests/data at the commit in SOURCE.txt
+ch22/fair_ai.txt,ai-constructed,,Faulty Draft 22.1

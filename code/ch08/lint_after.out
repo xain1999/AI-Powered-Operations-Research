@@ -1,0 +1,5 @@
+$ ruff check aior
+All checks passed!
+
+$ mypy aior
+Success: no issues found in 69 source files

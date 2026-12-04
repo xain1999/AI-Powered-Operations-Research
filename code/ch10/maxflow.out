@@ -1,0 +1,7 @@
+west: 21 locations; east: 11 locations with customer demand 6,408 units
+max flow NetworkX 45,427   LP 45,427
+min cut: 18 arcs, capacity 45,427, recomputed 45,427
+cut arcs: K004->K027, K004->K038, K010->K025, K010->K029,
+  K010->K037, K011->K017, K011->K040, K016->K013, K016->K027,
+  K018->K013, K018->K017, K018->K027, K020->K037, K020->K040,
+  K021->K017, K031->K025, K036->K040, W5->K013

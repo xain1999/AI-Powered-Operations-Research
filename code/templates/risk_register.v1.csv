@@ -1,0 +1,15 @@
+id,risk,mode,likelihood,impact,control,check,owner
+K01,A rule in the brief is missing from the model,M1,medium,high,Requirement trace reviewed before solving; checker written from the brief,aior/spec/checks.py,modeler
+K02,A rule or a lead time is modeled other than stated,M2,high,high,Independent checker simulates the plan from the brief,aior/verify/procure_checks.py,modeler
+K03,A sign or index convention is swapped,M3,medium,high,Known-solution tests and balance checks in the data's own convention,tests/test_ch10.py,modeler
+K04,An off-by-one in a loop or the first period,M4,medium,medium,Checker recomputes from orders or schedules; property-based tests,aior/verify/schedule_checks.py,modeler
+K05,A reformulation that is not equivalent,M5,medium,high,Evaluate the original function at the optimum; derive big-M from bounds,aior/models/cfl.py,modeler
+K06,A term with the wrong unit,M6,low,medium,Dimensional check on every model,aior/spec/units_check.py,modeler
+K07,A local or partial result reported as global,M7,medium,high,Global solver or bound; re-solve instead of extrapolating duals,aior/sensitivity.py,reviewer
+K08,A number or claim with no computation behind it,M8,high,medium,Grounding check and summary lint; reviewer reads every claim,aior/agent/loop.py,reviewer
+K09,Generated code that changes behavior or imports an unknown package,M9,medium,high,Golden master; imports checked against the lock file,ch08/check_imports.py,modeler
+K10,Confidential data sent to an outside AI service,,medium,high,Obfuscate before sending; leak check on every outgoing prompt,aior/risk/share.py,data owner
+K11,An allocation or roster treats a group unfairly,,medium,high,Fairness measures reported beside cost; criterion signed off,aior/models/allocate.py,decision owner
+K12,A model released without its checks or by its own author,,low,high,Release record with blockers; approver other than author,aior/risk/release.py,team lead
+K13,Third-party data or AI content without known origin or license,,low,medium,Provenance manifest checked against the repository,aior/risk/provenance.py,team lead
+K14,Instructions hidden in tool output or documents steer an agent,,medium,high,Tool results treated as data; approvals for every action,aior/agent/loop.py,modeler

@@ -1,0 +1,3 @@
+   44 nodes    244 arcs  LP   230,481.08 ( 0.01 s)  NetworkX   230,481.08 ( 0.00 s)  fractional LP flows 0  certified True
+  404 nodes   2392 arcs  LP 2,369,459.14 ( 0.04 s)  NetworkX 2,369,459.14 ( 0.05 s)  fractional LP flows 0  certified True
+ 1504 nodes   8988 arcs  LP 8,706,851.35 ( 0.24 s)  NetworkX 8,706,851.35 ( 0.18 s)  fractional LP flows 0  certified True

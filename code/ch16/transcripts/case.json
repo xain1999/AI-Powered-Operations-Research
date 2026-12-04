@@ -1,0 +1,12 @@
+{"note": "AI exhibit - constructed. Replies written for this book and replayed with ScriptedClient; every tool result is real.",
+ "approvals": [],
+ "replies": [
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {}}",
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {\"demand_changes\": [{\"product\": \"H\", \"week\": 4, \"factor\": 20}]}}",
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {\"demand_changes\": [{\"product\": \"H\", \"week\": 4, \"factor\": 1.2}]}}",
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {\"demand_changes\": [{\"product\": \"H\", \"week\": 4, \"factor\": 1.2}], \"shift_weeks\": [4], \"shift_cost\": 1200}}",
+  "{\"action\": \"call\", \"tool\": \"compare_plans\", \"args\": {\"first\": \"P1\", \"second\": \"P2\"}}",
+  "{\"action\": \"call\", \"tool\": \"compare_plans\", \"args\": {\"first\": \"P2\", \"second\": \"P3\"}}",
+  "{\"action\": \"answer\", \"answer\": \"The extra demand adds 7.6 housings in week 4 at 60 USD each, so contribution rises by about 456 USD. The week-4 shift adds 954.75 USD for a cost of 1,200 USD, a net change of -245.25 USD, so it does not pay. I have not published a plan.\"}",
+  "{\"action\": \"answer\", \"answer\": \"Raising week-4 housing demand by 20% changes neither the plan nor the contribution (difference 0.0 USD; contribution 23,296.44 USD): the plan already sells only the 40 contracted housings. The week-4 shift adds 954.75 USD of contribution for a cost of 1,200 USD, a net change of -245.25 USD, so it does not pay. Neither plan is better than the current one, so I have not published a plan.\"}"
+ ]}

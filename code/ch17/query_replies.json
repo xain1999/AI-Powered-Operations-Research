@@ -1,0 +1,15 @@
+{"note": "AI exhibit - constructed. Each reply is the translation a model might return; replayed with ScriptedClient. The answers are written by code from real solves.",
+ "items": [
+  ["What if demand for everything is 10% lower next month?",
+   "{\"kind\": \"what_if\", \"product\": \"all\", \"demand_factor\": 0.9}"],
+  ["Is the extra shift in weeks 2 and 3 worth it at 1,500 a week?",
+   "{\"kind\": \"what_if\", \"shift_weeks\": [2, 3], \"shift_cost\": 1500}"],
+  ["What is holding production back?",
+   "{\"kind\": \"explain\", \"topic\": \"bottleneck\"}"],
+  ["What if flange demand rises 20% in week 3?",
+   "{\"kind\": \"what_if\", \"product\": \"C\", \"weeks\": [3], \"demand_factor\": 1.2}"],
+  ["What if housing demand doubles in week 6?",
+   "{\"kind\": \"what_if\", \"product\": \"H\", \"weeks\": [6], \"demand_factor\": 2.0}"],
+  ["Cancel the Halvorsen contract and replan.",
+   "{\"kind\": \"out_of_scope\"}"]
+ ]}

@@ -1,0 +1,6 @@
+total demand 27,836 unit/year, capacity 59,300
+weak  : LP bound  867,533.94  MILP  956,812.20  nodes 5
+strong: LP bound  880,373.44  MILP  956,812.20  nodes 1
+open sites: ['W1', 'W2', 'W5', 'W6']
+enumeration of 255 site sets: 956,812.20 with ['W1', 'W2', 'W5', 'W6']
+feasibility violations: none

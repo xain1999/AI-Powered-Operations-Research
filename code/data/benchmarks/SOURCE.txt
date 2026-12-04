@@ -1,0 +1,1 @@
+PyVRP commit fc97fe02a106b39eabe4875eb52583ff5a3f61a9 (2026-11-24), tests/data

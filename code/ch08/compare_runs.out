@@ -1,0 +1,4 @@
+root gap: identical in 8 of 8 rows
+nodes   : identical in 8 of 8 rows
+time    : identical in 2 of 8 rows
+time    : largest change 21% among the 5 rows that took at least 1 s

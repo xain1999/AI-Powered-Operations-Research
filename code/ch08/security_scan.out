@@ -1,0 +1,7 @@
+line 12: S307 Use of possibly insecure function; consider using 
+    `ast.literal_eval`
+line 17: S301 `pickle` and modules that wrap it can be unsafe when 
+    used to deserialize untrusted data, possible security issue
+line 26: S602 `subprocess` call with `shell=True` identified, 
+    security issue
+Found 3 errors.

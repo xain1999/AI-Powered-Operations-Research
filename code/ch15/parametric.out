@@ -1,0 +1,24 @@
+week-1 machining capacity [h]: rate of the optimal value
+  100.00 to 101.40 h:  37.75 USD/h
+  101.40 to 131.40 h:  36.67 USD/h
+  131.40 to 165.90 h:  35.92 USD/h
+  165.90 to 175.80 h:  35.17 USD/h
+  175.80 to 175.90 h:  35.04 USD/h
+  175.90 to 179.63 h:  34.92 USD/h
+  179.63 to 196.20 h:  26.07 USD/h
+  196.20 to 201.90 h:  21.11 USD/h
+  201.90 to 202.68 h:  20.36 USD/h
+  202.68 to 203.14 h:  15.46 USD/h
+  203.14 to 218.43 h:  14.21 USD/h
+  218.43 to 222.10 h:  12.21 USD/h
+  222.10 to 235.44 h:   9.56 USD/h
+  235.44 to 237.37 h:   1.90 USD/h
+  237.37 to    inf h:   0.00 USD/h
+  largest difference from re-solving, 100 to 300 h: 3.6e-12 USD
+sum of the four machining shadow prices: 148.17 USD/h
+  + 10 h/week: re-solved gain  1453.67, shadow-price estimate  1481.67 USD
+  + 20 h/week: re-solved gain  2573.76, shadow-price estimate  2963.33 USD
+  + 40 h/week: re-solved gain  4097.28, shadow-price estimate  5926.67 USD
+  + 60 h/week: re-solved gain  4655.45, shadow-price estimate  8890.00 USD
+  + 80 h/week: re-solved gain  4682.94, shadow-price estimate 11853.33 USD
+  +100 h/week: re-solved gain  4690.24, shadow-price estimate 14816.67 USD

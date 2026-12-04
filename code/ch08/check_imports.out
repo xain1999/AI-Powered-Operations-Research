@@ -1,0 +1,4 @@
+pickle               standard library
+pyomo                in lock file
+pyomo_highs_bridge   UNKNOWN -- not in lock file; do not pip install
+subprocess           standard library

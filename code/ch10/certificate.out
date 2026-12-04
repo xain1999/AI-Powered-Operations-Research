@@ -1,0 +1,5 @@
+optimal plan: feasible True, cost 230,481.08 USD
+  no negative cycle: certified optimal
+plan from straight-line costs: feasible True, cost 234,064.58 USD
+  negative cycle: K010 -> K029 -> K037 -> K010
+  each unit pushed around it changes the cost by -0.21 USD

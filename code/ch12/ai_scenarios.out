@@ -1,0 +1,7 @@
+agreed model (200)   mean B  2,952  CV 0.22-0.25  corr of logs 0.41-0.51
+assistant (12)       mean B  2,801  CV 0.31-0.31  corr of logs 1.00-1.00
+rows below 20% of the median: [9] -> [[61, 36, 53, 32]]
+assistant, cleaned   mean B  3,050  CV 0.04-0.05  corr of logs 0.95-0.99
+plan from assistant (12)      K_m 10,855  E[profit]  157,494  5%  75,680  P(all served) 46.9%
+plan from assistant, cleaned  K_m 11,170  E[profit]  156,486  5%  70,073  P(all served) 51.8%
+plan from agreed model (200)  K_m 10,362  E[profit]  158,574  5%  84,149  P(all served) 38.4%

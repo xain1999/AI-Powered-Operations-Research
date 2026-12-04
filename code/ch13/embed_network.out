@@ -1,0 +1,7 @@
+training RMSE 0.127 percentage points (noise sd 0.10)
+limit 1.0%, equipment limits: speed 6.16 m/min at 195.0 C (true best 6.20)
+   defect: embedded 1.000, network 1.000, true 1.00%
+limit 1.5%, equipment limits: speed 8.00 m/min at 192.1 C (true best 7.51)
+   defect: embedded 1.236, network 1.236, true 1.72%
+limit 1.5%, range of the data: speed 6.00 m/min at 193.2 C (true best 7.51)
+   defect: embedded 0.978, network 0.978, true 0.93%

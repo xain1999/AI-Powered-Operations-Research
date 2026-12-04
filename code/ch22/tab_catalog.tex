@@ -1,0 +1,9 @@
+M1 & Omitted requirement & a rule in the brief has no constraint & 1, 3, 14, 21 & independent checker, requirement check (end stock), requirement trace, structural checks (index use, requirement coverage)\\
+M2 & Misread rule or timing & a rule is modeled, but not the rule stated & 9, 18, 19, 20, 21 & independent checker, independent schedule checker, roster checker, route checker\\
+M3 & Sign, index or convention & a direction, index order or sign convention is swapped & 2, 3, 10 & flow balance in the data's convention, known-solution test, structural checks (index use, requirement coverage)\\
+M4 & Off by one & a loop, slice or first period is wrong & 5, 9, 11 & independent feasibility checker, independent schedule checker, tour length recomputed independently\\
+M5 & Invalid reformulation & an equivalence is assumed that does not hold & 6, 13, 18 & big-M derived from bounds, independent checker, trained model evaluated at the optimum\\
+M6 & Units and dimensions & a term has the wrong unit & 4 & dimensional check\\
+M7 & Overclaimed result & a correct number is given a meaning it does not have & 7, 15, 19 & global solver and vertex enumeration, re-solve beyond the range, route checker\\
+M8 & Ungrounded number or claim & a number or statement comes from no computation & 16, 17 & grounding check, summary lint\\
+M9 & Code supply chain & code that changes behavior or imports the unknown & 8 & golden-master test, import check against the lock file, property-based test\\

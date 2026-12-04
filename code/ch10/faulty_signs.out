@@ -1,0 +1,8 @@
+two-way roads: correct 230,481.08; draft 230,481.08
+  checker: 44 violations, e.g.
+    node W1: outflow - inflow = -5054, b = 5054
+  W1 ships 0 and receives 5,054
+15% one-way: correct 241,319.46; draft 244,108.75
+  checker: 44 violations, e.g.
+    node W1: outflow - inflow = -5054, b = 5054
+  W1 ships 0 and receives 5,054

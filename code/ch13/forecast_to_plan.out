@@ -1,0 +1,8 @@
+seasonal naive          RMSE 21.92 MAE 15.03 bias +0.09  profit/wk    7069  regret 1248
+linear regression       RMSE 11.94 MAE  8.24 bias +0.02  profit/wk    7619  regret  698
+boosting, squared loss  RMSE 12.19 MAE  8.23 bias +0.39  profit/wk    7656  regret  662
+boosting, quantile 0.74 RMSE 13.39 MAE  9.64 bias +4.63  profit/wk    7643  regret  675
+perfect information: profit/week    8317
+seasonal naive          minus linear:  -550 +/-  52 USD/week over 20 years
+boosting, squared loss  minus linear:   +36 +/-  22 USD/week over 20 years
+boosting, quantile 0.74 minus linear:   +23 +/-  27 USD/week over 20 years; first year alone +106 +/- 112

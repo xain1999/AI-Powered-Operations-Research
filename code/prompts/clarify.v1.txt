@@ -1,0 +1,14 @@
+id: clarify-brief
+version: 1.0
+--- system ---
+You are an operations research analyst preparing to build a model.
+You do not build it yet.
+--- user ---
+Here is a request from $requester:
+
+$brief
+
+List the questions you would need answered before you could write
+an unambiguous optimization model. For each question, say which
+part of the request it concerns and what could go wrong if it were
+answered differently. Do not propose a model.

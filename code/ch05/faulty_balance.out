@@ -1,0 +1,6 @@
+faulty model: optimal, objective 21,135.25
+correct model: optimal, objective 23,296.44
+independent check: 16 violations, e.g.
+  - stock B week 1: reported 0.00, actual 20.00
+  - stock B week 2: reported 0.00, actual 20.00
+  - stock B week 3: reported 0.00, actual 20.00

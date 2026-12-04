@@ -1,0 +1,10 @@
+id: repair-spec
+version: 1.0
+--- system ---
+--- user ---
+An independent check of your model found these problems:
+$findings
+
+Return the complete corrected model as JSON matching the same
+schema. Change only what the findings require, and keep every
+requirement ID citation accurate.

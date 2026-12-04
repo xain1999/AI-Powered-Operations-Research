@@ -1,0 +1,19 @@
+Pyomo+HiGHS: optimal, objective 23,296.44 USD
+PuLP+HiGHS : Optimal, objective 23,296.44 USD
+largest difference between the two plans: 36.81 units
+violations, Pyomo plan: none
+violations, PuLP plan : none
+  primal objective (recomputed): 23,296.4417
+  dual objective              : 23,296.4417
+  largest dual infeasibility  : 1.4e-14
+  dual sign errors            : 0
+  largest complementarity gap : 1.4e-14
+machining shadow price by week [USD/h]:
+    [35.92, 36.67, 37.42, 38.17]
+overtime used [h]: 0.0
+contribution per machining hour [USD/h]:
+    {'B': 40.0, 'H': 30.0, 'F': 43.75, 'C': 36.67}
+contract shadow price, housings [USD/unit]:
+    [-11.83, -13.33, -14.83, -16.33]
+end-stock shadow prices [USD/unit]:
+    {'B': -38.97, 'H': -77.83, 'F': -31.13, 'C': -58.45}

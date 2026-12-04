@@ -1,0 +1,4 @@
+38 pinned packages written to requirements-lock.txt
+direct: highspy==1.16.0, networkx==3.7, numpy==2.5.3,
+    ortools==9.15.6755, pulp==4.3.1, pydantic==2.13.5, pyomo==6.11.0,
+    scikit-learn==1.9.1, scipy==1.18.1

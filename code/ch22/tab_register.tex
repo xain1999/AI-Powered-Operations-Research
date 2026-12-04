@@ -1,0 +1,14 @@
+K02 & A rule or a lead time is modeled other than stated & M2 & H/H & \path{aior/verify/procure_checks.py} & modeler\\
+K01 & A rule in the brief is missing from the model & M1 & M/H & \path{aior/spec/checks.py} & modeler\\
+K03 & A sign or index convention is swapped & M3 & M/H & \path{tests/test_ch10.py} & modeler\\
+K05 & A reformulation that is not equivalent & M5 & M/H & \path{aior/models/cfl.py} & modeler\\
+K07 & A local or partial result reported as global & M7 & M/H & \path{aior/sensitivity.py} & reviewer\\
+K08 & A number or claim with no computation behind it & M8 & H/M & \path{aior/agent/loop.py} & reviewer\\
+K09 & Generated code that changes behavior or imports an unknown package & M9 & M/H & \path{ch08/check_imports.py} & modeler\\
+K10 & Confidential data sent to an outside AI service & -- & M/H & \path{aior/risk/share.py} & data owner\\
+K11 & An allocation or roster treats a group unfairly & -- & M/H & \path{aior/models/allocate.py} & decision owner\\
+K14 & Instructions hidden in tool output or documents steer an agent & -- & M/H & \path{aior/agent/loop.py} & modeler\\
+K04 & An off-by-one in a loop or the first period & M4 & M/M & \path{aior/verify/schedule_checks.py} & modeler\\
+K12 & A model released without its checks or by its own author & -- & L/H & \path{aior/risk/release.py} & team lead\\
+K06 & A term with the wrong unit & M6 & L/M & \path{aior/spec/units_check.py} & modeler\\
+K13 & Third-party data or AI content without known origin or license & -- & L/M & \path{aior/risk/provenance.py} & team lead\\

@@ -1,0 +1,80 @@
+{
+  "name": "Kestrelwood Plant 1, four-week production plan",
+  "sets": [
+    {"name": "P", "index": "p", "description": "products",
+     "elements": ["B", "H", "F", "C"]},
+    {"name": "R", "index": "r", "description": "resources",
+     "elements": ["m", "a", "f"]},
+    {"name": "T", "index": "t", "description": "weeks",
+     "elements": ["1", "2", "3", "4"]}
+  ],
+  "parameters": [
+    {"name": "c", "indices": ["P"], "unit": "USD/unit",
+     "description": "contribution per unit sold"},
+    {"name": "h", "indices": ["P"], "unit": "USD/(unit*week)",
+     "description": "holding cost"},
+    {"name": "b", "indices": ["P"], "unit": "m2/unit",
+     "description": "warehouse space per unit"},
+    {"name": "a", "indices": ["R", "P"], "unit": "h/unit",
+     "description": "hours of resource r per unit of p"},
+    {"name": "u", "indices": ["R", "T"], "unit": "h",
+     "description": "regular hours of r in week t"},
+    {"name": "o", "indices": ["R"], "unit": "h",
+     "description": "maximum overtime of r per week"},
+    {"name": "k", "indices": ["R"], "unit": "USD/h",
+     "description": "overtime cost"},
+    {"name": "d", "indices": ["P", "T"], "unit": "unit",
+     "description": "demand forecast"},
+    {"name": "l", "indices": ["P", "T"], "unit": "unit",
+     "description": "contract minimum deliveries"},
+    {"name": "I0", "indices": ["P"], "unit": "unit",
+     "description": "starting inventory"},
+    {"name": "W", "indices": [], "unit": "m2",
+     "description": "warehouse space"},
+    {"name": "delta", "indices": [], "unit": "week",
+     "description": "length of one period"}
+  ],
+  "variables": [
+    {"name": "x", "indices": ["P", "T"], "domain": "nonnegative",
+     "unit": "unit", "description": "units produced in week t"},
+    {"name": "s", "indices": ["P", "T"], "domain": "nonnegative",
+     "unit": "unit", "description": "units sold in week t"},
+    {"name": "I", "indices": ["P", "T"], "domain": "nonnegative",
+     "unit": "unit", "description": "stock at the end of week t"},
+    {"name": "v", "indices": ["R", "T"], "domain": "nonnegative",
+     "unit": "h", "description": "overtime hours of r in week t"}
+  ],
+  "objective": {
+    "sense": "max",
+    "expression": "sum(t in T: sum(p in P: c[p] * s[p,t] - h[p] * delta * I[p,t]) - sum(r in R: k[r] * v[r,t]))",
+    "unit": "USD",
+    "requirements": ["R1", "R7"]
+  },
+  "constraints": [
+    {"id": "C1", "description": "capacity", "for_all": ["r", "t"],
+     "expression": "sum(p in P: a[r,p] * x[p,t]) <= u[r,t] + v[r,t]",
+     "requirements": ["R2", "R3", "R4"]},
+    {"id": "C2", "description": "overtime limit",
+     "for_all": ["r", "t"], "expression": "v[r,t] <= o[r]",
+     "requirements": ["R4"]},
+    {"id": "C3", "description": "stock balance (I[p,0] = I0[p])",
+     "for_all": ["p", "t"],
+     "expression": "I[p,t-1] + x[p,t] - s[p,t] == I[p,t]",
+     "requirements": ["R5", "R7"]},
+    {"id": "C4", "description": "sales ceiling",
+     "for_all": ["p", "t"], "expression": "s[p,t] <= d[p,t]",
+     "requirements": ["R5"]},
+    {"id": "C5", "description": "contract deliveries",
+     "for_all": ["p", "t"], "expression": "s[p,t] >= l[p,t]",
+     "requirements": ["R6"]},
+    {"id": "C6", "description": "warehouse space", "for_all": ["t"],
+     "expression": "sum(p in P: b[p] * I[p,t]) <= W",
+     "requirements": ["R8"]},
+    {"id": "C7", "description": "end stock (t = 4 only)",
+     "for_all": ["p"], "expression": "I[p,'4'] >= I0[p]",
+     "requirements": ["R9"]}
+  ],
+  "assumptions": [
+    "A1-A7 of the assumptions register (Table 4.3)."
+  ]
+}

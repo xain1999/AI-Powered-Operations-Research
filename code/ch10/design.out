@@ -1,0 +1,7 @@
+no new road: 230,481.08 USD/year
+MILP: 229,304.39  build W2-K002, W5-K034
+LP relaxation bound: 226,512.26  (gap 1.22%)
+enumeration of 256 subsets: best 229,304.39  build W2-K002, W5-K034
+W2-K002 alone saves 1,084.83 after its fixed cost of 1,400
+W5-K034 alone saves 104.10 after its fixed cost of 2,300
+together they save 1,176.69

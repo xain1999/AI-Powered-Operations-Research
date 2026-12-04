@@ -1,0 +1,11 @@
+item,level,evidence,refs,would_move
+Predict-then-optimize,established,Standard practice. Costs of forecast error measured by the decisions they cause (Chapter 13),elmachtoub2022 bengio2021,
+Trained models embedded in MILPs,established,Exact MILP encodings of ReLU networks in maintained open-source tools (Chapter 13),fischetti2018 ceccon2022,
+First-order LP methods on CPUs and GPUs,established,PDLP shipped in OR-Tools and HiGHS and adopted by several commercial solvers. Accuracy set by tolerance,applegate2021pdlp lu2025gpu,
+Learned components inside MIP solvers,emerging,Large gains on families of similar instances from one source. Not a general-purpose default,gasse2019 nair2020 bengio2021,Gains across MIPLIB-style heterogeneous sets with proven gaps
+Decision-focused learning,emerging,Benchmarks show lower decision regret than two-stage training on some problems,elmachtoub2022 mandi2024,Consistent regret reduction on held-out industrial data
+Auto-formulation from natural language,emerging,High accuracy on simple benchmarks and 35-65% on harder ones with a solver in the loop. Constraint formulation is the bottleneck,ramamonjison2023nl4opt huang2025orlm ahmaditeshnizi2024optimus xiao2025survey chen2026optengine,Accuracy on realistic briefs judged by independent checkers rather than by matching one objective value
+LLM-guided heuristic and algorithm search,emerging,Verified improvements on specific well-defined problems. Agentic heuristics below expert level on new problems,romera2024 novikov2025 liu2024eoh ye2024reevo chen2026heurigym,Expert-level results on new problems without problem-specific scaffolding
+Agents from request to deployed decision,speculative,No published evaluation with hidden checkers on real decision tasks,,A designed study (Chapter 21) with escaped defects at or below expert level
+General learned solvers replacing exact MIP,speculative,Surveys frame learning as augmenting exact solvers rather than replacing them,bengio2021,Learned solvers that prove optimality gaps on standard sets
+A measured productivity gain for OR teams,speculative,Studies in software development disagree in sign. No controlled study found for optimization modeling (searches to December 2026),peng2023 becker2025,Randomized studies on modeling tasks with hidden checkers

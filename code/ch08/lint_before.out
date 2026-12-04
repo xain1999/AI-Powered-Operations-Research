@@ -1,0 +1,17 @@
+$ ruff check aior --statistics
+5	UP037 	[*] quoted-annotation
+4	RUF005	[ ] collection-literal-concatenation
+2	RUF022	[*] unsorted-dunder-all
+2	B905  	[ ] zip-without-explicit-strict
+1	UP017 	[*] datetime-timezone-utc
+1	RUF046	[ ] unnecessary-cast-to-int
+1	UP012 	[*] unnecessary-encode-utf8
+Found 16 errors.
+[*] 9 fixable with the `--fix` option (7 hidden fixes can be enabled with the `--unsafe-fixes` option).
+
+$ mypy aior
+aior/verify/plant_checks.py:32: error: Incompatible types in assignment (expression has type "float", variable has type "int")  [assignment]
+aior/verify/cfl_checks.py:61: error: Incompatible types in assignment (expression has type "tuple[float, tuple[str, ...]]", variable has type "tuple[float, tuple[()]]")  [assignment]
+aior/models/plant_pulp.py:45: error: Argument "objective" to "PlanSolution" has incompatible type "float | None"; expected "float"  [arg-type]
+aior/models/biobjective.py:65: error: Need type annotation for "keep" (hint: "keep: list[<type>] = ...")  [var-annotated]
+Found 4 errors in 4 files (checked 27 source files)

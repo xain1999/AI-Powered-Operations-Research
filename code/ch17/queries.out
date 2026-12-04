@@ -1,0 +1,28 @@
+[1] Q: What if demand for everything is 10% lower next month?
+    understood: demand for all products x 0.9 in weeks 1, 2, 3, 4
+    answered: Net contribution 23,067.74 USD against 23,296.44 USD
+    now, a change of -228.70 USD. The plan is verified.
+[2] Q: Is the extra shift in weeks 2 and 3 worth it at 1,500 a week?
+    understood: second shift in weeks 2, 3 at 1,500 USD a week
+    answered: Net contribution 23,036.05 USD against 23,296.44 USD
+    now, a change of -260.39 USD. The plan is verified.
+[3] Q: What is holding production back?
+    understood: what limits production
+    answered: Limiting resource: machining. An extra hour is worth
+    35.92 to 38.17 USD, but only for the first 5.9 extra hours in one
+    week with the others fixed. Beyond that, ask a what-if question.
+[4] Q: What if flange demand rises 20% in week 3?
+    understood: demand for couplings x 1.2 in weeks 3
+    answered: Net contribution 23,296.44 USD against 23,296.44 USD
+    now, a change of +0.00 USD. The plan is verified.
+[5] Q: What if housing demand doubles in week 6?
+    rephrase: I could not turn this into a question I can answer
+    (what_if.weeks.0: Input should be less than or equal to 4;
+    what_if.demand_factor: Input should be less than or equal to 1.5).
+    I can answer what-if questions about demand (50% to 150%) and the
+    second machining shift in weeks 1 to 4, and what limits
+    production.
+[6] Q: Cancel the Halvorsen contract and replan.
+    refused: That is outside what this tool does. I can answer what-if
+    questions about demand (50% to 150%) and the second machining
+    shift in weeks 1 to 4, and what limits production.

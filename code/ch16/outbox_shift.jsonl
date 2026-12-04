@@ -1,0 +1,1 @@
+{"plan_id": "P2", "status": "optimal", "verified": true, "violations": 0, "contribution": 26036.05, "shift_cost_total": 2400.0, "net_contribution": 23636.05, "units_sold": {"B": 243.0, "C": 124.4, "F": 213.0, "H": 40.0}, "scenario": {"demand_changes": [], "shift_weeks": [2, 3], "shift_cost": 1200.0}}

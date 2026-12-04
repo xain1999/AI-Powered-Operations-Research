@@ -1,0 +1,10 @@
+ft06     LB   47  CP-SAT     OPTIMAL              best    55.0 bound    55.0  gap   0.0%    0.0 s  checked ok
+ft06     LB   47  HiGHS MILP optimal              best    55.0 bound    55.0  gap   0.0%    0.7 s  checked ok
+kw10x5   LB  569  CP-SAT     OPTIMAL              best   569.0 bound   569.0  gap   0.0%    0.0 s  checked ok
+kw10x5   LB  569  HiGHS MILP maxTimeLimit         best   569.0 bound   374.6  gap  34.2%   30.0 s  checked ok
+kw10x10  LB  589  CP-SAT     OPTIMAL              best   759.0 bound   759.0  gap   0.0%    0.5 s  checked ok
+kw10x10  LB  589  HiGHS MILP maxTimeLimit         best   845.0 bound   674.0  gap  20.2%   30.1 s  checked ok
+kw15x10  LB  829  CP-SAT     OPTIMAL              best   903.0 bound   903.0  gap   0.0%   16.9 s  checked ok
+kw15x10  LB  829  HiGHS MILP maxTimeLimit         best  1136.0 bound   683.1  gap  39.9%   30.1 s  checked ok
+kw20x10  LB 1104  CP-SAT     FEASIBLE             best  1120.0 bound  1104.0  gap   1.4%   30.0 s  checked ok
+kw20x10  LB 1104  HiGHS MILP maxTimeLimit         best  2284.0 bound   782.5  gap  65.7%   30.2 s  checked ok

@@ -1,0 +1,8 @@
+fingerprint  golden b2061b0048999970  refactor 04e76bf826d55d60
+demand      0 of  40 values differ
+cost        0 of 320 values differ
+capacity    7 of   8 values differ
+fixed       7 of   8 values differ
+site W1: capacity 5,700 -> 5,700, fixed cost 197,000 -> 233,000
+optimal cost  golden 956,812.20  refactor 1,006,715.51
+open sites after refactor: ['W2', 'W4', 'W5', 'W8']

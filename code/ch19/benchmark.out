@@ -1,0 +1,7 @@
+RC208: 100 customers, 25 vehicles, capacity 1000, service 10
+reference solution: 4 routes, checker no violations
+  length with trunc1 distances: 776.10
+  length with exact  distances: 778.93
+OR-Tools   5 s: 5 routes, length 791.67, gap to reference +1.64%, checker 0 violations
+OR-Tools  30 s: 5 routes, length 791.67, gap to reference +1.64%, checker 0 violations
+OR-Tools 120 s: 5 routes, length 789.78, gap to reference +1.39%, checker 0 violations

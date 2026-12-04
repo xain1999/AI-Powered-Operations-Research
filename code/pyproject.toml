@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aior"
+version = "1.0.0"
+description = "Companion code for AI-Powered Operations Research"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{name = "Mohammed Islam Hadjoudj"}]
+dependencies = ["numpy", "scipy>=1.11", "pydantic>=2", "pyomo>=6.7",
+                "pulp>=4", "highspy", "ortools",
+                "networkx", "scikit-learn", "pandas"]
+
+[project.optional-dependencies]
+openai = ["openai"]
+anthropic = ["anthropic"]
+app = ["streamlit==1.67.0"]
+nonlinear = ["idaes-pse==2.13.0"]
+dev = ["pytest", "hypothesis", "ruff", "mypy"]
+
+[tool.setuptools.packages.find]
+include = ["aior*"]
+
+[tool.ruff]
+line-length = 72
+target-version = "py312"
+extend-exclude = ["ch08/exhibit_*.py"]     # deliberately faulty
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "RUF"]
+# E741 flags names such as I and l. Here they are the book's symbols
+# for inventory and contract minimums, and matching the mathematics
+# is worth more than the rule, so it is switched off deliberately.
+ignore = ["E741"]
+
+[tool.ruff.lint.per-file-ignores]
+# int(round(x)) is redundant for floats but states the intent.
+"aior/data/kestrelwood.py" = ["RUF046"]
+
+[tool.mypy]
+ignore_missing_imports = true

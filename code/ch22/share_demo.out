@@ -1,0 +1,8 @@
+secrets checked: 5 words, 17 values
+raw data:       17 found: 0.6, 0.8, 1.2, 1.5, 12, 16, 24, 30
+disguised data: 0 found
+disguised margins: P1 77.76, P2 133.30, P3 122.19, P4 88.86
+objective: real 23,296.44, from disguised 23,296.44
+restored plan, checked on the real data: 0 violations
+  dual infeasibility 7.1e-15, duality gap 0.0e+00
+not hidden: margin ratio H/B real 1.5000, disguised 1.5000

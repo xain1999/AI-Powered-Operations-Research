@@ -1,0 +1,8 @@
+{"note": "AI exhibit - constructed. Replies written for this book and replayed with ScriptedClient; every tool result is real.",
+ "approvals": [],
+ "replies": [
+  "Sure! Let me solve the plan for you.",
+  "{\"action\": \"call\", \"tool\": \"optimize\", \"args\": {}}",
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {\"shift_weeks\": [4, 4]}}",
+  "{\"action\": \"call\", \"tool\": \"solve_plan\", \"args\": {\"shift_weeks\": [5]}}"
+ ]}

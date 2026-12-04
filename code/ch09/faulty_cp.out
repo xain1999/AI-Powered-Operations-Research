@@ -1,0 +1,9 @@
+as drafted, horizon = longest job (47): INFEASIBLE
+after the 'fix', horizon = sum (197): OPTIMAL, makespan 51
+  lower bound 47, known optimum 55, checker: 6 violation(s)
+    job 0 op 5 starts at 7, before op 4 ends at 47
+    job 1 op 5 starts at 0, before op 4 ends at 48
+    job 2 op 5 starts at 0, before op 4 ends at 28
+    job 3 op 5 starts at 0, before op 4 ends at 34
+    job 4 op 5 starts at 4, before op 4 ends at 51
+    job 5 op 5 starts at 0, before op 4 ends at 44

@@ -1,0 +1,15 @@
+40 customers, 88 pallets, vans of 12 pallets
+OR-Tools (30 s): 8 routes, 808.7 km, checker 0 violations
+  route 1:  3 stops,  8 pallets, back at 12:39
+  route 2:  7 stops, 12 pallets, back at 12:39
+  route 3:  7 stops, 12 pallets, back at 12:16
+  route 4:  6 stops, 12 pallets, back at 12:13
+  route 5:  5 stops, 11 pallets, back at 12:16
+  route 6:  3 stops, 10 pallets, back at 12:12
+  route 7:  4 stops, 12 pallets, back at 12:56
+  route 8:  5 stops, 11 pallets, back at 13:12
+lower bound (no time windows, 20 cut rounds): 679.9 km; gap at most 15.9%
+as planned: 8 routes, 808.7 km (+0.0), checker 0 violations
+all windows all day: 8 routes, 772.6 km (-36.1), checker 0 violations
+vans of 14 pallets: 7 routes, 766.0 km (-42.7), checker 0 violations
+stops of 10 minutes: 8 routes, 809.9 km (+1.2), checker 0 violations

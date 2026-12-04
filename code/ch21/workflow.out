@@ -1,0 +1,21 @@
+requirements: numbers not in the request or files: 50
+model v1 [AI draft]: optimal
+    reports 66,688.28, checker 68,817.57 (+2,129.29), 5 violations
+    stock K2 week 5: 33 < safety 80
+    stock K1 week 8: -87 < safety 120
+    stock K2 week 8: -63 < safety 80
+    stock K1 week 11: -84 < safety 120
+    stock K2 week 11: -60 < safety 80
+    K1 S3 week 2: 482 units priced at 18.22 (tier from 800), list 19.01
+    K1 S3 week 5: 643 units priced at 18.22 (tier from 800), list 19.01
+    K1 S3 week 8: 660 units priced at 18.22 (tier from 800), list 19.01
+    K2 S3 week 2: 401 units priced at 24.29 (tier from 800), list 25.34
+    K2 S3 week 5: 417 units priced at 24.29 (tier from 800), list 25.34
+    K2 S3 week 8: 364 units priced at 24.29 (tier from 800), list 26.40
+model v2 [AI, corrected]: optimal
+    reports 68,357.32, checker 68,357.32, 0 violations
+summary v1 lint:
+    numbers not in the analysis: 5,900
+    no assumptions stated
+    certainty words: will
+summary v2 lint: 0 issues

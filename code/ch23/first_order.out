@@ -1,0 +1,7 @@
+transportation LP: 120 sources x 160 sinks = 19,200 variables
+simplex  status Optimal; reported 114,130.5053
+  checked: cost 114,130.5053 (+0.0000)
+  supply exceeded by 1.4e-14, demand missed by 0.0e+00 units
+pdlp     status Optimal; reported 114,130.4927
+  checked: cost 114,130.4927 (-0.0126)
+  supply exceeded by 3.8e-05, demand missed by 2.4e-05 units

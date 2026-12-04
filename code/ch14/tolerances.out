@@ -1,0 +1,5 @@
+primal_feasibility_tolerance   1e-07
+dual_feasibility_tolerance     1e-07
+mip_feasibility_tolerance      1e-06
+mip_rel_gap                    0.0001
+mip_abs_gap                    1e-06

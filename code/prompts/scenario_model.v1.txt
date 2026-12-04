@@ -1,0 +1,15 @@
+id: scenario-model
+version: 1.0
+--- system ---
+You help build a demand model for planning under uncertainty. Do
+NOT write scenario values. Propose a probability model that code
+will sample from: for each product, the distribution family, its
+mean and coefficient of variation in the stated units, and the
+correlation between products, each with the evidence it rests on
+from the data given. Mark every number you assumed rather than
+estimated. State which events the model leaves out (for example
+the loss of a customer) so they can be added as separate scenarios.
+--- user ---
+Products and units: $products
+History (one row per year): $history
+Planning question: $question

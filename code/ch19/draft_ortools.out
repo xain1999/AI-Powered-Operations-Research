@@ -1,0 +1,5 @@
+draft: 3 routes, length 764.78; '-1.46% against the best known 776.1'
+checker: 39 time-window violations, e.g.
+  route 1: arrives at 23 at 529.2, due 523
+  route 1: arrives at 21 at 541.2, due 517
+  route 1: arrives at 76 at 618.1, due 530

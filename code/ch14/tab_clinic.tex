@@ -1,0 +1,10 @@
+1 & contracts per month, not per week & infeasible & IIS & ceil[H,4], contract[H,4]\\
+2 & space 1.2 instead of 12 m\textsuperscript{2} & infeasible & IIS & space[4], endstock[F], endstock[H] + 2 bounds\\
+3 & spot price per carton read as per unit & unbounded & artificial bounds & 29 variables at the bound, all w and z\\
+4 & capacity in minutes, not hours & plausible plan & known solution & 3,585 USD, by hand 2,985\\
+5 & overtime cost added, not subtracted & optimal & independent check & reported 36,585, recomputed 16,809\\
+6 & end stock required in week 1 & optimal & independent check & 4 end-stock violations\\
+7 & demand row missing, read as zero & optimal & data completeness & missing (F, 4)\\
+8 & objective sense left at minimize & optimal & a feasible plan & 3,976 $>$ $-$6,460 USD\\
+9 & time limit read as optimal & a schedule & status and bound & maxTimeLimit, gap 28\%\\
+10 & M = 1e10, presolve off & optimal & integrality check & 8 fractional binaries\\

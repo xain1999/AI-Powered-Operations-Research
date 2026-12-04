@@ -1,0 +1,6 @@
+opened: Net contribution [USD/month] = 23,296.44 (+0.00 against no shift); checker passed
+shift in weeks 2 and 3: Net contribution [USD/month] = 23,636.05 (+339.61 against no shift); checker passed
+demand 90%: Net contribution [USD/month] = 23,205.33 (+137.59 against no shift); checker passed
+shift cost 1,500: Net contribution [USD/month] = 23,036.05 (-260.39 against no shift); checker passed
+report: **Recommendation.** Do not run the second shift in weeks 2 a ...
+exceptions: 0
